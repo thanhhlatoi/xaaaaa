@@ -1,0 +1,28 @@
+# Dữ liệu và ảnh có khuôn mặt người: không đưa lên git
+gộp ảnh/
+anh_test/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+# Môi trường, log, file tạm
+venv310/
+__pycache__/
+*.log
+runs/
+# Trọng số: chỉ giữ model tốt nhất (960)
+*.pt
+runs_local/*
+!runs_local/notebook/
+runs_local/notebook/*
+!runs_local/notebook/deep_train/
+runs_local/notebook/deep_train/*
+!runs_local/notebook/deep_train/deep_yolo26s_960/
+runs_local/notebook/deep_train/deep_yolo26s_960/*
+!runs_local/notebook/deep_train/deep_yolo26s_960/weights/
+runs_local/notebook/deep_train/deep_yolo26s_960/weights/*
+!runs_local/notebook/deep_train/deep_yolo26s_960/weights/best.pt
+# Notebook còn output (có ảnh mặt)
+NHANDIEN_body_face_executed.ipynb
+tools/NHANDIEN_body_face_original_backup.ipynb
+tools/notebook_resume.ipynb
